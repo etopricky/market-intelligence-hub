@@ -1,6 +1,174 @@
 {
-  "total": 1536,
+  "total": 1566,
   "items": [
+    {
+      "id": "60abf4909bf9fc42b6",
+      "category": "market",
+      "title": "Korean Food, Beauty Firms Push 'K-Wellness' Abroad",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVlWZ21LaGx5akJ2TU90bWVFeGRWTEI1Z19rb0ROZjBPRTRGeXB6UUREZWFaM25LYmZNeUJzY0pMSzl5aVg4c3Y3TnlYSHVEcGpSM1N3bEJsLUdjUGJuUWRxdHN5SGtvLUtULVRsdDBxUUxldkJyVFVpT3kxaElDMkFMbjZRR1J1QW53UlN3NUxMM1Nh?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-11-29T21:30:14+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
+      "id": "259bce4ca298eea360",
+      "category": "future",
+      "title": "The main trend in the domestic fund market is exchange-traded funds (ETF). Active funds that generat..",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wSFdPdEdmTHlPUTA5Q0k2VkplWE5XdnU5ZE8xZndHM3E5aVFlWU5vLW9UOGVweEpWbURfODFmbGlWUk9rQmpUWE1MSzRQenc?oc=5",
+      "source": "매일경제",
+      "published": "2026-11-29T20:58:03+00:00",
+      "group_type": "C",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
+      "id": "57397a891e01ac8f26",
+      "category": "market",
+      "title": "Methyl Ionone Market To 2035: Premium Fragrance Demand Supports Forward Growth - News and Statistics",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXptUnhBeGRXMGVJRURPWnNIbW1Yek5uNFliQk51TDkyTXV5RFc1NlRyYk1hM3VDbDQ3X1FtUHdGOEcwT2pjZHdadF9CZHlJRnVtejNRVEVDVUZLcGl5a0s4ZE91RU0wdkRFaFJvNVJWSXdlT2pVTjdfZml4VWZCOUlCMzF4YTNXQnJ4VVlJcEU0ellWcnhaQlkzZUI5eldoQmhGLXNKLWJUcDMwS3NpUzNEcTRyUHZGUUNtTkNEdXlLV0xWVmh5Y3BJMTBlT0Q2?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-29T19:36:06+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
+      "id": "0f96fe9b7bf00ee8dc",
+      "category": "future",
+      "title": "Laser Optics Market to Reach US$ 21.7 Bn by 2031, Growing at 12% CAGR: Latest Report by Wissen Research",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbGNrVjhzeFF6R2xCRFIzdW5jMnotSFF1cnRSb185dzdXMDF2Rk1EeU1SRWE4OGNuUGg4c0lFMVgwSUxDdlZiOVZjTnlDbFJlbWFmMGUzSzlFVjNYWjUyVm1VWlVsbk8xZkdIbUZDX1dJU2VkUHBDU2pRdDJMNV9Od0phQU9YWnVxRUtnby1VamxvMzlHdGRxWnNKMXpWV3BsR1JMZFQ4Q2wtekUwUDlWaThsT3ZNOU82aTZXOXU4VWdGekt2dXdFUXc0SEZ0Q20zTHgxN3VhTHREbHFPNXMwaUdwVUlKOTcxVnM2UVBoOA?oc=5",
+      "source": "PR Newswire UK",
+      "published": "2026-11-29T15:46:00+00:00",
+      "group_type": "C",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
+      "id": "cc6e68817948cdd45b",
+      "category": "brand",
+      "title": "Korean Food and Beauty Firms Push Into Global Wellness Market",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZzdxTUlTbUNWSlpVeUR0aE12SzhOR1lad0tUZ0V3ZFBRekZrWmZ3ME9wQTJvYk9YQ0w4Z2doWUVtVU9acXE5aGVGQzNSdTYzcVdRWUNiRDNvUWEzNktFTEF3emJNdUlaVmZFYzV2MzVmWGZSRjRXRzVJYWlZTm9HUzhOckRIRVlTdGNCVW5uT0drSHJobm9VVElTa3djdw?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-11-29T08:59:12+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
+      "is_core": 1
+    },
+    {
+      "id": "904902b5993fc85ab1",
+      "category": "market",
+      "title": "Premium Cosmetics Market Size, Forecasts Report 2026-2035",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NkZIcE1aNXJOMGRVRFp0RnpxejNRdjdZRVNGNG1sX05QQlNlQnlvSGp2Z2o1ck5KTlhYRHNfTkVvMnFNNzZHRWZWUURwWFN5U0hPMVZPRjNHUktBVXBEaDNycDhOMVo1MnFJNHpRRllmbzMxS19FMQ?oc=5",
+      "source": "Global Market Insights Inc.",
+      "published": "2026-11-29T08:58:58+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
+      "id": "4e043d218af6ee656e",
+      "category": "channels",
+      "title": "Indian D2C brands expand globally across UAE, US and Asia",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZG9zV1hoRTlCZ2w0V3BRcGZwWVEzVWZXNWN2TzVrVnNnNVlXUEVFYl84eHV4WWFOUm11TEMxRVpIVWlYRkUxODNidjF3TFZpT3BYZXJoNTJvb19JbERnLTFxa2p2MVRpVDdSZ2FQWHlCMWdMLWktRE42a3F1czZwSGJESHJVSDdfSjVsR0JfWmxVbmROR0xydEFjZ19ub0tEWWRmV3k4OGVoRVI1WklKd3Y5bFJFa05WLVVhYnppcTRvcnZXaDE0MzBNQ05BTjNTUWJkVkxJZzhkaDZaRmpfTm5QONIB4wFBVV95cUxOZG9zV1hoRTlCZ2w0V3BRcGZwWVEzVWZXNWN2TzVrVnNnNVlXUEVFYl84eHV4WWFOUm11TEMxRVpIVWlYRkUxODNidjF3TFZpT3BYZXJoNTJvb19JbERnLTFxa2p2MVRpVDdSZ2FQWHlCMWdMLWktRE42a3F1czZwSGJESHJVSDdfSjVsR0JfWmxVbmROR0xydEFjZ19ub0tEWWRmV3k4OGVoRVI1WklKd3Y5bFJFa05WLVVhYnppcTRvcnZXaDE0MzBNQ05BTjNTUWJkVkxJZzhkaDZaRmpfTm5QOA?oc=5",
+      "source": "Storyboard18",
+      "published": "2026-11-29T05:31:01+00:00",
+      "group_type": "B",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
+      "is_core": 0
+    },
+    {
+      "id": "bed626fdd8eca2316e",
+      "category": "channels",
+      "title": "OSAJI: The Japanese Skincare and Lifestyle Brand Going Beyond Beauty",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGdmR3FJOVJxMVhhZFBUaDJyWThMVUVyQnNuUjBJd3JZYkRGdkJ6YWZMdTFZdWN5b21PeXdTOER2Nkh3Y1BzbUpiQ1FBcWwwNHNGVXBXWTlNR210VWNpYjN3bDRZbkE4YmhZNER0bXdMZ3pOb0tTb3JIVXdqQ3FDaEhoNTV6X0hkVU1fazFMenp0eWRYcVZOMThPU1NzaS1aQldudG1VSWtISU5M?oc=5",
+      "source": "The Worldfolio",
+      "published": "2026-11-29T05:11:38+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
+      "is_core": 1
+    },
+    {
+      "id": "80af457b69f2d53ffe",
+      "category": "future",
+      "title": "Korean biopharma firms tap China's fast drug development to expand pipelines",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83dGtaOUpiZU5IUVRqNGVMTTN6SEctbXhFZWd6djNnVjlwSWF3UzRGOUhNakNaLURwOW5tTm9DV05UNmxZMlpocEQ5enlzRGkyMk9CQVlLWHVJY25JVHlhcHBtN3BnR2ZxMWhEaHVn?oc=5",
+      "source": "머니투데이",
+      "published": "2026-11-29T04:22:51+00:00",
+      "group_type": "C",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
+      "id": "ba732cc0aba5b378f9",
+      "category": "future",
+      "title": "AI进工厂与机器人任务商业化：11月22日至28日78起融资中60起属AI产业链",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3d20za3lyUFRsX0h0NjJsYVdWTlBkVWRHYUlHcUl6eVFuSU1ZRjdHT0d2UjB1aEpVXzJzRHFEc1BXSlZFbHlNZ1d6SEphUXZ6dm9law?oc=5",
+      "source": "虎嗅网",
+      "published": "2026-11-29T03:47:37+00:00",
+      "group_type": "C",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
+      "id": "1884850c85f07ce01d",
+      "category": "market",
+      "title": "Cosmetic Active Ingredients Market To 2035: Demand Accelerates on Skin-Identical and Fermented Actives - News and Statistics",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMGJaVHpRcjY0NUE0dmJWU251UlBxekg3TEpaVjN2U0lRbnBodnpnYWhTOEFrMFhSa1hjb3p1bmJ3ZS1Ha3VEaW10dzhGNU1FZmluNVY1RkZpU0V2bzBYZ1QtVDVGYVZEeWZwa1JlLUU1NUFEOGJXWWdMYS16TXpDUm0wNHJBQTZDcXZ1M2hYaFo5YmFrZDd3Z3VNdUVzQ1NoUlZaWnJZajlPZ3UtNlpWN0V2dXlLMG9yTUJDQlFfUGlEWHVDekc4aGJFVW9fb01DRTFsN1BkMVhHbmtfTC1lQnBDUTc?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-29T00:21:05+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
+      "id": "5dc25bba3f28fe5feb",
+      "category": "brand",
+      "title": "Unmask taps founder's beauty pageant experience to reach U.S. consumers",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQzdoNzhtMVVIb3lsVDNiamJnU1N6bExoNEpmdEU0QlZkbzVfS2NGZm95MFZvM0VxLXE1ejVGT0FiN3R2c0Q4RW85SVYtZzFCdXhQdll5c2JVSUdDU2x5RVFSOVVfQ0doX0k0eTctUGQ4VjBLWFdNTldwUWdOaXBuQnVn0gGWAUFVX3lxTE1lVjVZQldfQmlkRlVGSlVNdFA1YTBTM2xPWEo2c0JYZGpJcW1NX1dnXzRDMVVVcWMtc3QyaFI0aWk3X0VhVlJsS3czSkZYNU9jSVBTVE16anZBRTV5QUVYNjJfcnZaaTRYVXJqU2hnV3hkV2VnWDdjS3pXNnFjRXpjVkdVUGRtV3ZublRxZ202N3JiTkxaZw?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-11-28T23:00:00+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
+      "is_core": 1
+    },
     {
       "id": "ff44f96b40e7326608",
       "category": "channels",
@@ -13,6 +181,20 @@
       "status": "公开报道·待独立核实",
       "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
       "related": "信弘达 · 源采 · 半柴",
+      "is_core": 0
+    },
+    {
+      "id": "a01f86ad562ed473d1",
+      "category": "future",
+      "title": "Big Pharma's Biotech Shopping Spree Tops $444 Billion as Patent Cliff Looms",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vSjZJMWJNS0tBc0wxQnFWbEhiUkpGc2VNajJxbW5udzdlWDJhQk5NczdCRTh4TklEeTY5NUI4Nm1lVldRNTNtcl9rTk9EQnNEV0hYdDUwdHplb3VBZEw0bU51Q1RSZUM3dVA2U0NVeEpzMjhFRnc?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-11-28T22:05:00+00:00",
+      "group_type": "C",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
       "is_core": 0
     },
     {
@@ -100,22 +282,8 @@
       "is_core": 0
     },
     {
-      "id": "7ea790d04594fc72ea",
-      "category": "market",
-      "title": "Make December feel better with these beauty, wellness and fitness Advent calendars",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX01lbEZQemY5MnB0Y0lFSjhWTFhtTTlPVEVYQm5Fdi1WXzdTamh2ODBfT1k3bmt6aWNRc1JCamlCZzJiRzh3cXJmWHpUaWYwRm94LXo3Mko5TlFUOF9SLUpsMVgxY1BQNmhYc0lvbUl0dTE0ZlQ1T1VzYWpkQXFrNEduX01idnM?oc=5",
-      "source": "Women's Health",
-      "published": "2026-11-28T10:29:22+00:00",
-      "group_type": "B",
-      "score": 3,
-      "status": "公开报道·待独立核实",
-      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
-      "related": "圆方 · 信弘达 · 源采",
-      "is_core": 1
-    },
-    {
       "id": "c7afb9e37c112a0e31",
-      "category": "market",
+      "category": "brand",
       "title": "Nykaa Teams Up With Dutch Brand Gisou For Exclusive India Launch",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1lxVFdRUUw3b2ZtLXhUNDhLcV82RWFZOG1PcU15RElxQ25meWZwTE9ibVNtMUdrMW1GbEJtbzdlSEwtZkpzMjZTbzlHeF85ckNlbjYtUGV4Wm8wUWJodVlySEdXMFZYRVdyMmtKbGNvbTgtVnRHNG5abDFyOEhyajRDeWpoeVhKZ0gteTMya0M4NVp3?oc=5",
       "source": "Sahi",
@@ -123,8 +291,8 @@
       "group_type": "B",
       "score": 2,
       "status": "公开报道·待独立核实",
-      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
-      "related": "圆方 · 信弘达 · 源采",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
       "is_core": 0
     },
     {
@@ -297,11 +465,25 @@
     },
     {
       "id": "d73b87f95345352d87",
-      "category": "market",
+      "category": "channels",
       "title": "Moisturizing Scalp Scrub Market To 2035: Premiumization and Scalp Health Drive Growth - News and Statistics",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHdxZUFiZDRjQUNSWk02bjVORFNnZ0IzdTZmQVhRd1pUanlfaEFma2NXblJBQjh5QXRLeXBObnJuUXVkUWpScWMzbzZGMzRwZFpFcXl6cW1tcUlVZUtHR2Vmak9PQU5ILVpXT212Vm10TWRtbDJwT1dwaXRlY3E2LXBacUpmaENyM0FmMXFFd0toN3lwZmRzNnNvRGhyUG43N002enRqekhLOUFtS3dVNUhPTnlaSjBEMEdQZU1LNDRheWlxZDQwZHdn?oc=5",
       "source": "IndexBox",
       "published": "2026-11-27T22:46:04+00:00",
+      "group_type": "B",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
+      "is_core": 0
+    },
+    {
+      "id": "f1d8f2e3edb51c56a8",
+      "category": "market",
+      "title": "These Advent Calendars for Teens Are All Major Sale for Black Friday",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EMnVOWk85eVUtS0NLMU1fVlYyLThyVU54Q2FrM1ktNTZwTm54ODZERmQzY2ZJR0gzZTFnV1ExaHRRWmk4eTV2TDZOXzZDVkh2NVJXY0w4eUZvUHVHNmRuWnhwUUlIX1FqaWpj?oc=5",
+      "source": "Glamour",
+      "published": "2026-11-27T19:58:27+00:00",
       "group_type": "B",
       "score": 2,
       "status": "公开报道·待独立核实",
@@ -321,6 +503,34 @@
       "status": "公开报道·待独立核实",
       "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
       "related": "信弘达 · 源采 · 半柴",
+      "is_core": 1
+    },
+    {
+      "id": "cdb27959f6a8f075bf",
+      "category": "future",
+      "title": "Investment companies: new rules, new risks, new opportunities",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPclhGVDFVZm1KbmVwMlE0SmxjdG96eHRwZUU5UVgwQTRIOVJHd2ppcW9uWXNyS0xuQ1FfVkpyRWFhdS1vVkF6dDBMSEdEQkhXbXp6REFlZ1dhcHA3MlN0eVZDVGtrSGxRSkJwYlBEUUxZRWJ4NFQ2MjZYaWFSaUZ4QXlIanJsWVp2NDNBVlowclJKZUtP?oc=5",
+      "source": "QuotedData",
+      "published": "2026-11-27T18:02:40+00:00",
+      "group_type": "C",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
+      "id": "5bc48d9a33242e985e",
+      "category": "market",
+      "title": "Take 30% Off Some of Our Favorite Beauty Advent Calendars for Black Friday",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwWFJSNkpXU3BWTnBpZzZiY3BCTEozdHFtYWJyckdfQmlmQnRtXzlhMUppZktSbElYbExRSmxzbGZyM3hLbXNFX2NxRnFvUFJmVjNORldqaWZibGRkZFJIeW1FSUFCUU5LNVBma3I2UjhuZUU?oc=5",
+      "source": "Glamour",
+      "published": "2026-11-27T17:42:05+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
       "is_core": 1
     },
     {
@@ -380,6 +590,20 @@
       "is_core": 1
     },
     {
+      "id": "e7f66348ee52c8b2f0",
+      "category": "market",
+      "title": "Wind Point-backed Voyant Beauty acquires packaging firm Jade Road",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0FXRFpLQ2prVkFVNGxoYWdHaUVPa1pWSXNmQXd3bzB3WUdoamtyaFZkdjZOcUxXSHpLQlg4bUFZMllHLXpXWnhwWG1Kbi1qT004eW1QbTRRRkkxeThyblo3Mm1VdHdQTTNoYzNiVFFwNFNGSFcxZE8ySXJ3cDRJQ1dFeEZVci1rNWdERzRSakd5ZlpvaDJUcGZFR0t5Yzl1QThaUGNOTjN0VHI5bUE?oc=5",
+      "source": "PEI Private Equity",
+      "published": "2026-11-27T14:43:26+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
       "id": "1e9030016015b636ab",
       "category": "channels",
       "title": "{Funding Alert} Bloom Hotels Secures Rs 700 Cr from Kedaara Capital for Expansion",
@@ -400,20 +624,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTFJVTS13OHpaRWNIRVBrN0h5eW8yNkZESDZCMlJqZ2RHY2hDSGpUSW1OSl9WRVlmUHZCcy1EZUxnLVoyRVZnUTVveThGZnFNTUxaaW5mblBYQ09tQjVhWWw3UC04VlEyaXlVRXBibFdZNHJWeXJiRnN0c0d5eHdFNnlBZWx4OGw1UjZ0c0Q2TkF3ZUFZOWxmQlJBRDZ4ZC0yVHgzMzJkTWttNUlLeDhtTGt1YWNBV05nR19JdkppUnBhdm1JcVBXcnNlUHU1aUxKS3Z2UDRiUklLTFh1R25lYkswMFpqeFJuVHp4eDJUZEJuNHVFOU5oaHpMak9QSUNhUDF5WmVqN2hWSDNsc09wZThtTXkxWHppMzUtbDM0S1NSVGZfUFHSAasCQVVfeXFMTnI4bUFBdlRGb2NMQnM5V1dvWFBlcW1DU0dVSFBnbEU4RlByLWFwWXlob3RCZTRGQk8wNmxLU2paV2phQ0ZkSkdyVktabmYxSFV4cVVGdzNKZlVYME1GNzJVOXdGeXhoMElMOGtzeVB3d0NWSDBNTFE5S3lPR0U4bk9SdkV5UjhYN0h4c2l3N0YwNzNNblZRMEJJc2dVbWpRcjI5UHRlb29ZdzlkdmFPX1BfcElYTnlySlRCbGdUU0RQeU0wOUxFaWZQSHZteUw2MzRHdHo2cmg1NVBlYm1hREh0cU5nbl8zNmpEM1BDSjhpRTFvRXhYYzVaakQwV0VUNkp3dVA5bklHNXo2bUF4NndBVEltODF6Y0d0UW1jTnZnZUhXU3ZkdXVpQVE?oc=5",
       "source": "electronics.economictimes.indiatimes.com",
       "published": "2026-11-27T13:21:08+00:00",
-      "group_type": "B",
-      "score": 3,
-      "status": "公开报道·待独立核实",
-      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
-      "related": "信弘达 · 源采 · 半柴",
-      "is_core": 0
-    },
-    {
-      "id": "b788567b64634614b5",
-      "category": "channels",
-      "title": "Pudu Robotics Accelerates APAC and Middle East Expansion with 300% Growth and Strengthened Strategic Partnerships",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZW1yRVIzTTRVWG95Mzhub05XWGpQSWpWREdKUjhhQkJDaHgwYVFKSUxGRDBSVXlUUWZ0Y0E5ZU1IUnJpR3gtNUYyTWFnR1I4bHBGTzE0bEJSempTMXY2M1JwMjhKVVNmV3RUSDNNNlZaeDZ0QW1palhIMXBXeUtFNnR6dWp1cWxkRUtPYzNsb0V2T1ZhNVZEckhmRXpjTDBKVzVRMm5QT1lCc2RfbFItcUV1NV9rQ1dkMVd5Vl91aEotN1gzTUZQcDBkeGx5cG5nR0RITjFIVWhlaHlRUzR0Z00zM3BSZW42UHdyT3RhZ3IzWklGdFRWRFNBck9SU1E?oc=5",
-      "source": "PR Newswire UK",
-      "published": "2026-11-27T12:57:00+00:00",
       "group_type": "B",
       "score": 3,
       "status": "公开报道·待独立核实",
@@ -448,6 +658,20 @@
       "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
       "related": "圆方 · 信弘达 · 源采",
       "is_core": 1
+    },
+    {
+      "id": "b788567b64634614b5",
+      "category": "channels",
+      "title": "Pudu Robotics Accelerates APAC and Middle East Expansion with 300% Growth and Strengthened Strategic Partnerships",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMGRialVTWVJUdTFxTzJ6U1VUU0FJenVVSEhobHdfZDA0cmU2ZWpqM0NjR1hjX0w5U3dnNExlQ1Y1Tk1rSEFLaEt1VGV4amk4WFpmOVdDWEZ4YjZwMncxZXI4VG9wR09tNVlhLThPWlFvdkVsWU9acVdOOHVHb1k3cjJkRnJweDZjajIyel9yRndSdTVSYi1fNlkzd1czcS0tRm93UDJEekFIUWFmNUUtUFFZMDI5VEF0MnZYWFBDSEl3S1V6Q09DYkNQajVIRmlhV0dsdmprRGVIQ0hqRjl2blhYYVlueUxXaExjX2Vha01BZFZJVEdXbGhPUFJpbjhOM1I0?oc=5",
+      "source": "PR Newswire",
+      "published": "2026-11-27T12:07:35+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
+      "is_core": 0
     },
     {
       "id": "3f894e0bdde8fbfe6d",
@@ -506,6 +730,20 @@
       "is_core": 0
     },
     {
+      "id": "662b55edf9f80118bc",
+      "category": "brand",
+      "title": "Las Maracas Expands North India Presence with Launch in Gurugram",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTRZVEtQWWhBbDdUdGc2WlM5eGd0UUVIdDllemlhMTJOcHRweWFNUmtiM1YzSWRscG11Q0FlSUtQandiMjYwSlNSM202VmphdVBNS3g0S2RYejhxZ3lxYjc1T2ZqMGx6RXBPdzJ4MkdVQVNVTGlROXRTc0hadi1XWUoxal9LVV8tTDlKR2ZyYnJuU1JNTjVr?oc=5",
+      "source": "Indian Retailer",
+      "published": "2026-11-27T10:51:06+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
+      "is_core": 0
+    },
+    {
       "id": "42eb155de3b52518b1",
       "category": "market",
       "title": "Solid Shampoo Market to Reach USD 2,579.2 Million by 2033,",
@@ -534,6 +772,20 @@
       "is_core": 0
     },
     {
+      "id": "1df97c7ac6caeb95b0",
+      "category": "brand",
+      "title": "The Vogue Business Beauty Trend Tracker",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eFRtR1g5NG15VmJxdk9GX3B1V1FJdWRDdkJPb1pHMWk3d2pwMV81WFBURlJxaHRadVZTWUFKR1VSc21KX1lyVTUxa2NSa05nRmxUU1FRb1hFVWNvc2hDZ25YYUQ0Y09jMzNhLTZuWGk?oc=5",
+      "source": "Vogue",
+      "published": "2026-11-27T10:30:00+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
+      "is_core": 1
+    },
+    {
       "id": "039598e5f0256b5a4f",
       "category": "brand",
       "title": "The Rise, Fall, and Future of Makeup Artist-Led Brands",
@@ -560,6 +812,20 @@
       "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
       "related": "跨行业观察",
       "is_core": 0
+    },
+    {
+      "id": "f91ca3747dda9a8991",
+      "category": "market",
+      "title": "Take Up to 60% Our Favorite Beauty Products for Black Friday—From a Viral K-Beauty Face Mask to Scalp Serum",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IeFFkVHRSeVBGc0U1NjE5VjQ5TlBaakRRUHlXY0h3bU1zS003c2hrXzQ1ZVc2Yk1MaUxZdnVUTFZ5VkQ2THFBa2RlaURDdV9EUWtzTDJrQ2J4ajBwLV92QWp0V19GSlk3ZDQzRHdqSE1fX1pt?oc=5",
+      "source": "Glamour",
+      "published": "2026-11-27T10:00:00+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
     },
     {
       "id": "412c33ab744dcf1d0f",
@@ -688,6 +954,20 @@
       "is_core": 0
     },
     {
+      "id": "7ea790d04594fc72ea",
+      "category": "market",
+      "title": "Make December feel better with these beauty, wellness and fitness Advent calendars",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX01lbEZQemY5MnB0Y0lFSjhWTFhtTTlPVEVYQm5Fdi1WXzdTamh2ODBfT1k3bmt6aWNRc1JCamlCZzJiRzh3cXJmWHpUaWYwRm94LXo3Mko5TlFUOF9SLUpsMVgxY1BQNmhYc0lvbUl0dTE0ZlQ1T1VzYWpkQXFrNEduX01idnM?oc=5",
+      "source": "Women's Health",
+      "published": "2026-11-27T08:00:00+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
       "id": "aa1ca142104bd4fc80",
       "category": "market",
       "title": "Bath, Skin & Hair Market in South Korea: Size, Trends and Forecast to 2035",
@@ -700,6 +980,62 @@
       "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
       "related": "圆方 · 信弘达 · 源采",
       "is_core": 1
+    },
+    {
+      "id": "126844dae497730edf",
+      "category": "channels",
+      "title": "Fragrance Free Micellar Water Market in South Korea: Size, Trends and Forecast to 2035",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXVENkQ1andLc3JreWJEVVJZdkNaNTd1QkV3SzNQXzhsdTdRRUhUQlRGR1E5cHVtQ3dxdWFxc1JNY0xxaWpDaEY4Nl9XQ25PN24xR0xmNURzczdreHZxWVlFalNodEVCeTBKMmFEX0czTUF5MXVNeU9mc09jbkFNT1lRclRKSUtyNVlYZ2Z5dTU3Zlh4ci1OaG1JYTNhMzYtXzBOMDVCMXhVT1RBM0ZnaVM2QTFqd043ejFQUURiOW9fMDBUazJDag?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-27T08:00:00+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
+      "is_core": 1
+    },
+    {
+      "id": "02b01093da838d8348",
+      "category": "future",
+      "title": "2026科学家创业百人论坛暨北京科学家创业团年度峰会在京成功举办",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zRzVfOC1leW9yY1FEc3BRQlRsWE9sS25hLWRCbHFFa0RRbGJOQ2thLXp2aHVHaE9pLUhmQjh3LVBkcnIzR0VBczc0Zms0dUFxLWtVRm93?oc=5",
+      "source": "投资界",
+      "published": "2026-11-27T08:00:00+00:00",
+      "group_type": "C",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
+      "id": "9f9036f61b4375d72d",
+      "category": "market",
+      "title": "Color Safe Scalp Massager Market in Russia: Size, Trends and Forecast to 2035",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE9WNXJ2MTY2bWJDV0oyUWlhN0JGbU9haUhWTXU1a3VSM0NUWGNFWjU1OVdvT1VSUnV0RVJyZG1DTXZZMUwybFNWTFNxT0lCXzBHdkRlRWJ1bmZUdHppUTdiTUsyUVQxb0o4SWhFOTN0OWhSNXE0WF8tWVJsaUxDOC1sUDM3WmFvOVM1dUFsOGswekI5RkZLOWRmMFQ4akl2TldPblJTWGxBb1NKTWk4eDFncENLdzkzbmNVVw?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-27T08:00:00+00:00",
+      "group_type": "B",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 0
+    },
+    {
+      "id": "2a2733866fbc075b94",
+      "category": "future",
+      "title": "Innovation and technology",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkZkMDQtaW5oWVJfdmNaVnlndXgtMTdrWFRyZ0I4bG0zOG1QY0xiX21RcmFQemF6b2RLekM0NDMwS3NjbTViYXl4M2VzUkNKd2RqZ1MtVEdOeTZPckFKOEQtU1VOWFBQc3E1a2RzRVZURDZZQXNmZlJ6a1VxMDhuNlJnWjQ4WTNoRFZMSVV6WnBXMk9yWGhGMEtB?oc=5",
+      "source": "North Atlantic Treaty Organization | NATO",
+      "published": "2026-11-27T08:00:00+00:00",
+      "group_type": "C",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
     },
     {
       "id": "fe12afd21446ed6c2f",
@@ -747,7 +1083,7 @@
       "id": "cfcf265a28664c2648",
       "category": "channels",
       "title": "COSMAX tops 100 million monthly units, discusses supply chain expansion",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlBeUM5ZHZHWHFLbU1yQVhyNTVZWTlQaHo3MHJtLUpSNHA3ODVxM1FQT1VwbnZEQnJSdDdaYWV1ZGVucVhMcTd5U1Qxd1VTVjFBNi1Ua09yXzFhVE9vcVY2Q1BMc2kyQXJ6V1VpbGc3aEY1T20tTTk1S0E3OXkxZ2VyUHd4dXJVcVhLQ1R6REZXTzjSAZMBQVVfeXFMUDJ5QXlDOWR2R1hxS21NckFYcjU1WVk5UGh6NzBybS1KUjRwNzg1cTNRUE9VcG52REJyUnQ3WmFldWRlbnFYTHE3eVNUMXdVU1YxQTYtVGtPcl8xYVRPb3FWNkNQTHNpMkFyeldVaWxnN2hGNU9tLU05NUtBNzl5MWdlclB3eHVyVXFYS0NUekRGV084?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00SlVTUG5TNEJfTElZNkZlVl92REhLNGUzMmw0eWRyOGtQMUhRMGlrU3BiYnlfcm1Ca0ZxdjJQUzFNbHNjeEdab3BRM1FQREs2ZUo3U2Y5amxzVDBjTXRlMmdYSE45SnlRMWtpQk44eHRQT0VPc2swMEU3RVYxRVHSAZMBQVVfeXFMUDJ5QXlDOWR2R1hxS21NckFYcjU1WVk5UGh6NzBybS1KUjRwNzg1cTNRUE9VcG52REJyUnQ3WmFldWRlbnFYTHE3eVNUMXdVU1YxQTYtVGtPcl8xYVRPb3FWNkNQTHNpMkFyeldVaWxnN2hGNU9tLU05NUtBNzl5MWdlclB3eHVyVXFYS0NUekRGV084?oc=5",
       "source": "Chosunbiz",
       "published": "2026-11-27T06:47:00+00:00",
       "group_type": "B",
@@ -1010,6 +1346,20 @@
       "is_core": 1
     },
     {
+      "id": "22fd8bd78ffdeae05d",
+      "category": "market",
+      "title": "Woody Solid Perfume Market To 2035: Sustainability and Portability Drive Growth - News and Statistics",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTl9vM3VhWmFROXRReUpaRmlDdmpiUU9KbmpsOFc4Q2ZxT3BNV0ZWc2RXQ19ucHNKSVVUc1VNRTVOZ0Znb21JNldISEN2NzJhSkdRRTBwZVdsMkVJTG1DT3d3OE5BNDR2R056MDZlSTFWWFJ4cU1hSnBUNnpEbWRjNWZfVWVGTE15NWJtWVlEd1pLN2t5ZEFseS1YTTAyTk1PNUdQejQ1b0hHRXp3eFgyZFk0VlN1dzlsRGtoUk5WNXdKek0?oc=5",
+      "source": "IndexBox",
+      "published": "2026-11-26T21:01:06+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
       "id": "67d7c4ea3af64756e5",
       "category": "brand",
       "title": "K-beauty boom puts Kuwait on GCC cosmetics map",
@@ -1035,6 +1385,20 @@
       "status": "公开报道·待独立核实",
       "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
       "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
+      "id": "254f6fd64d4229f704",
+      "category": "channels",
+      "title": "How ESW Drives Global Expansion For Beauty and Fashion Brands",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDFTcXg3OV9sQXRtcFVKcF90MnFucnVjVE5lR3Itb2FGUjJvaGNQLXA4bmZ0VWVkbHJ3RzVBc0RWbHBpTzRMcHN0MXhZTzJ5aXZKSVg4c1NhRkkyTnF2cm5UVUtYY05uQzllS3Azd3VMVXhMWTcxZGRDRmlyemZEbzVwOHJaYlpRTWhJX0RpYUgtck5Ob2oxRmMzRkt6THM3UXdMbQ?oc=5",
+      "source": "WWD",
+      "published": "2026-11-26T19:52:32+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
       "is_core": 1
     },
     {
@@ -1078,6 +1442,20 @@
       "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
       "related": "跨行业观察",
       "is_core": 0
+    },
+    {
+      "id": "f4b5c7ef03e7c072f0",
+      "category": "market",
+      "title": "18 best beauty advent calendars for 2026: A shopping editor's guide to the ones that are still in stock",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR2lOVFltejR6NG5iWG9SNXZGODdidTFaRl85UEZaUkRxTDZWLUVDRmRyM3k4NXl6dlB6Mm9ZU0RTdmRsc2lKOXVLZmxFUF9DUVcwa2o2ay05NVFyd1ZiSnMyOXNRX3FfM0pWN1AzUGl0MXYwZGFYUng2dktsTkhTeG9JbjVDQzZ6NWQ0?oc=5",
+      "source": "HELLO!",
+      "published": "2026-11-26T17:05:51+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
+      "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
     },
     {
       "id": "47ff36a7c1116462bf",
@@ -1262,6 +1640,20 @@
       "is_core": 1
     },
     {
+      "id": "bb00b1b914317ce1ce",
+      "category": "brand",
+      "title": "E.l.f. Brands to open Hote.l.f. pop-up with Palm Tree Club & Hotel for Art Basel Miami",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHak1FWHZVMDFLR1lTSzFUWnVDQTBiYmgxcnNHM3dTX2xrZXpwcXduY3QycVJJVjc4RUNGQ2dVSkd1eU9lTndzbE5kRVRTeWg2ei1SNEg5dk45QS1SakVOLVhHeDFSSlZKNUU2eDNWUzAwOXdON1pzODhBYw?oc=5",
+      "source": "Cosmetics Business",
+      "published": "2026-11-26T13:12:43+00:00",
+      "group_type": "B",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
+      "is_core": 0
+    },
+    {
       "id": "147c30ff0635eb1ebb",
       "category": "research",
       "title": "Overview of the Personal Care Specialty Ingredients Market: Key Insights on Industry Growth and Future Prospects",
@@ -1274,20 +1666,6 @@
       "guidance": "核对INCI/原料合规、配方稳定性、功效证据与量产成本。",
       "related": "圆方 · Q-LAB",
       "is_core": 1
-    },
-    {
-      "id": "bb00b1b914317ce1ce",
-      "category": "market",
-      "title": "E.l.f. Brands to open Hote.l.f. pop-up with Palm Tree Club & Hotel for Art Basel Miami",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHak1FWHZVMDFLR1lTSzFUWnVDQTBiYmgxcnNHM3dTX2xrZXpwcXduY3QycVJJVjc4RUNGQ2dVSkd1eU9lTndzbE5kRVRTeWg2ei1SNEg5dk45QS1SakVOLVhHeDFSSlZKNUU2eDNWUzAwOXdON1pzODhBYw?oc=5",
-      "source": "Cosmetics Business",
-      "published": "2026-11-26T12:45:54+00:00",
-      "group_type": "B",
-      "score": 2,
-      "status": "公开报道·待独立核实",
-      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
-      "related": "圆方 · 信弘达 · 源采",
-      "is_core": 0
     },
     {
       "id": "0e3354673bd759f796",
@@ -1528,6 +1906,34 @@
       "is_core": 1
     },
     {
+      "id": "13c9f2a2057d17460b",
+      "category": "future",
+      "title": "Best Biotech Stocks to Buy for November 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GWXkyaXg4Q3V5d0p4LXVPSGgyNmJISEZjTDBzUXdOT3Y1b3ZxTFBmT3pXMU1rVldNd2REel9IaFBac2hZX1VibjczM0hFTmx1MUhOeXQyMkZXdy1vcW9sTzg3MmR6Q2F2QzVZYnhPcHY?oc=5",
+      "source": "Zacks Investment Research",
+      "published": "2026-11-26T08:00:00+00:00",
+      "group_type": "C",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
+      "id": "aaf6cc29f35543575b",
+      "category": "future",
+      "title": "Asia's economic powerhouse",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNlVVYlV3bDhEcGdMT0xBZXlGZWJJZXpKakNJbkRYUjlHTDhlYTNnSmxWaEt4TnRqZWhncnRZR19CVGlrZ1g0ZDVPa0NpcVdEemNsZGRkaVg?oc=5",
+      "source": "Singapore Economic Development Board (EDB)",
+      "published": "2026-11-26T08:00:00+00:00",
+      "group_type": "C",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
       "id": "1ee85fe4251c662d08",
       "category": "channels",
       "title": "{Funding Alert} GIVA Raises Rs 90 Cr as India's Organised Jewellery Retail Market Grows",
@@ -1543,16 +1949,16 @@
     },
     {
       "id": "480f793bcd78df3f8f",
-      "category": "brand",
+      "category": "channels",
       "title": "Musinsa sets sights on Europe as it expands global push in fashion and beauty",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVRmxKMS1LS000SFRPUFZGTUFPWEVTemZTQ29wNTVLOUJCOURaclNjQTV1TkdjSU9oTGVNQl9ZNHMwTUNlRS0xa09GcEd0MWdVN3V0dzd2cU0waHRtM1ZEOTloTmN6YXQyM2Yxek9EM0p5cFp3VkJGT3l5cw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xWXBnSFVkdHh3UmJjeTlPejVWVXJKRzRPUm5VSWFmZkdWb2hxUmxTTFY3UUR5d2RRT0dMd3pad2xQMUt3Z0YwZjBWcFN0ZXZOR3ZwajlmWUVPZTJkdXVtV2RXa1F2ekJKVzJzdG53?oc=5",
       "source": "머니투데이",
       "published": "2026-11-26T07:50:00+00:00",
       "group_type": "B",
       "score": 4,
       "status": "公开报道·待独立核实",
-      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
-      "related": "圆方 · 信弘达",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
       "is_core": 1
     },
     {
@@ -1753,7 +2159,7 @@
     },
     {
       "id": "4bfea88a14e3f0a4b7",
-      "category": "channels",
+      "category": "brand",
       "title": "Eternal Beauty Holdings Reports 13.8% Growth in Adjusted Interim Profit",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGdyTUFPUWl0d2tNaVlOY3UtZVV2cUYtLW1wWXJsVGxiTW9PSXNpNzdTM1pkWjl3OFhmU19kNktSUmVCSXhEcTBQNWxlNk9QTUx4MzRvWWJPcXRlM3VzQTlGX3pnZTlhUEdKQURzUnN5LURlUFhoWWVybjdHOXJheFd0MmNRR0k4Tjl2MXp3Rlc4QVpXNmRHbUtPQVhnTHJKUFdObko5ajJsdjQ?oc=5",
       "source": "Global Cosmetics News",
@@ -1761,8 +2167,8 @@
       "group_type": "B",
       "score": 3,
       "status": "公开报道·待独立核实",
-      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
-      "related": "信弘达 · 源采 · 半柴",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
       "is_core": 1
     },
     {
@@ -1881,7 +2287,7 @@
       "id": "294040b1158835976d",
       "category": "brand",
       "title": "Gmarket to launch beauty section and support brands' overseas expansion",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTVdDT0RsaVBWZG1nV1hIbHFqTlg0N0NxTk43SjE1LXhvNmtrVWtWckUwYkw2OENiYTA1VjZVNmVsdVdfMXZGOGZ6R3JBY2dIeFdZNVh0OE0taWxWdUFPRWtSWUpkOGN4bjRCUVZJUFpfWEQwbDYyTUc5ei1vQzh3bkQ1V2dSWWdpbjQzMDdmUFN1bGvSAZMBQVVfeXFMT01XQ09EbGlQVmRtZ1dYSGxxak5YNDdDcU5ON0oxNS14bzZra1VrVnJFMGJMNjhDYmEwNVY2VTZlbHVXXzF2RjhmekdyQWNnSHhXWTVYdDhNLWlsVnVBT0VrUllKZDhjeG40QlFWSVBaX1hEMGw2Mk1HOXotb0M4d25ENVdnUllnaW40MzA3ZlBTdWxr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ublRhZnozX0NGTmppZFNTcERMR0NXaHBTUnpXcUlZQWNILUQ3YV9jeDdyWTJTNk9vc3R2TVVUM0M1RDU2Q0FFQlFyYl96WVVhNTI1eHktX0VibjdjNEZWWm02bmZhNHNJN0lCbGVabFlxQ0JtSGlFd1NRNTVkazDSAZMBQVVfeXFMT01XQ09EbGlQVmRtZ1dYSGxxak5YNDdDcU5ON0oxNS14bzZra1VrVnJFMGJMNjhDYmEwNVY2VTZlbHVXXzF2RjhmekdyQWNnSHhXWTVYdDhNLWlsVnVBT0VrUllKZDhjeG40QlFWSVBaX1hEMGw2Mk1HOXotb0M4d25ENVdnUllnaW40MzA3ZlBTdWxr?oc=5",
       "source": "Chosunbiz",
       "published": "2026-11-26T00:15:00+00:00",
       "group_type": "B",
@@ -1890,20 +2296,6 @@
       "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
       "related": "圆方 · 信弘达",
       "is_core": 1
-    },
-    {
-      "id": "526114553a102af81f",
-      "category": "future",
-      "title": "GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWlZhbjNhU3MtR09IWXFuT0FJZGhCblhTdDdaMElyeUxMRngwUjZ2WnllQXJuOU1HZFVkYno2czVPQXlCekhQdVNRRnBVV3lqSXNYMVJod3YyU0FQbjJkNFVGTHlzR245cHZKcHMxT1hNcnBBNFl6S3daby1LQkc5a3hLWHlOOVdqRmRNcXFfOXA0M0J5akZDZkgySFQxaUNEVGU2SFRMNWlxOS1qazRQaXAzLW1RYjdQTzVhN3psbTRSd1JxWjBFY1BpRENwLUh2UHJCWjAtR3BZb3ZoOWU0di1xclQ5a3B1TldTSjRqbDVLOXVfcDdGLXpkZkUxdC1EUGhEQnhTb3ZFYmlBUFVKWmxFNA?oc=5",
-      "source": "The Malaysian Reserve",
-      "published": "2026-11-25T22:43:35+00:00",
-      "group_type": "C",
-      "score": 3,
-      "status": "公开报道·待独立核实",
-      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
-      "related": "跨行业观察",
-      "is_core": 0
     },
     {
       "id": "b7249e9372d56ef2b6",
@@ -1934,6 +2326,34 @@
       "is_core": 1
     },
     {
+      "id": "d8903e1b9ae6f0decd",
+      "category": "research",
+      "title": "Korean skin care startup ARTICLIP targets global growth with affordable products",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZm1PT1NWZVUyVzQ3d2drWExHLWZ0QXJUQTItNUUyQm1wMTdfb3F0MWozZktpOXdvRW9MazBqZXJlaXlvWGtwUlFLVWZ6OFdvaHQ3YVA3YzJjUklEVG9VVmhYcWNtWDNaSVNKdG0yWV9GOEtTMEtQWHpDNVBNQXdEcnd30gGWAUFVX3lxTE1kVlB2NjdIQlpnZ2EweE1uUmt4NjZwbGpXQ2VMLVdWdGFLXzZGN0l2dlpPUTlxX2xDRjEwLVphTWFoNm4wTzNLRkxsQUxZNjR5SF9yNHNUTDBtbEVwa3psQVpKV3otZjlYYVBOWVZPME0xM2N6V2VNeDRadUtYT25LZFZHNThMaENxNTBLUWt0WWF1WWRpUQ?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-11-25T21:00:00+00:00",
+      "group_type": "A",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "核对INCI/原料合规、配方稳定性、功效证据与量产成本。",
+      "related": "圆方 · Q-LAB",
+      "is_core": 1
+    },
+    {
+      "id": "526114553a102af81f",
+      "category": "future",
+      "title": "GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSHJNaUZjYnJGZUxwR0ltRVdlZldZc3prcE4tRi13YW9HS0oxRktMZU5pWHVZMmJDSFVZcG02bFFlWm1LejFtWjhoR2RqM1lEWTlhLUpoaTYxdWRqazRQVDN0REtqZzdzc0xRY3N0TUZObVZ4ZElzY1NjTldkOGNBeGFRanZoTVVfMDJxQ28ySENmRzFLTkYtTTVaOG9qLWZ5emMyVHY1NVJYZmZITFNqV1BkV2doc0NtRkw4cTdDUmFvWTFVT0NyZGRMNEhpLTVPT0xWSjJZbkJSYWlZSFFSSldUSHo5aWhQeTcwcnI0WnNtTk5mTDhZbEtNQVZ0Q182QXRENVlUMmk3UmliUFA2YUNha0NLTG1odVk3MkJR?oc=5",
+      "source": "PR Newswire",
+      "published": "2026-11-25T20:59:00+00:00",
+      "group_type": "C",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
       "id": "38ca57368a9dd2f41f",
       "category": "future",
       "title": "GenScript Biotech Corporation AIDD Revenue Doubles to $37.8M in First Half",
@@ -1960,20 +2380,6 @@
       "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
       "related": "信弘达 · 源采 · 半柴",
       "is_core": 0
-    },
-    {
-      "id": "904902b5993fc85ab1",
-      "category": "market",
-      "title": "Premium Cosmetics Market Size, Forecasts Report 2026-2035",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NkZIcE1aNXJOMGRVRFp0RnpxejNRdjdZRVNGNG1sX05QQlNlQnlvSGp2Z2o1ck5KTlhYRHNfTkVvMnFNNzZHRWZWUURwWFN5U0hPMVZPRjNHUktBVXBEaDNycDhOMVo1MnFJNHpRRllmbzMxS19FMQ?oc=5",
-      "source": "Global Market Insights Inc.",
-      "published": "2026-11-25T19:57:27+00:00",
-      "group_type": "B",
-      "score": 3,
-      "status": "公开报道·待独立核实",
-      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
-      "related": "圆方 · 信弘达 · 源采",
-      "is_core": 1
     },
     {
       "id": "d4ba41a3442e54a9aa",
@@ -2033,7 +2439,7 @@
     },
     {
       "id": "0c4b119abd07f3c983",
-      "category": "market",
+      "category": "brand",
       "title": "True North Social Expands Its Beauty Marketing Agency Practice for Skincare, Cosmetics and Hair Care",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGtqVldoQ256aFVnYlVsWktSekRrbmY1SVdOLVBuZWRSaWZtSURiTjhIZU1BenlneW9ydnFTaEhGbE5HMFRjWXB4SnQzUVphcWUtNnJ5SVJWTmZ3Qmp2dmNVaE5YMVZacFJ4SlBTQTZHdjRYNnRtMWQ4TTB5cHBGdzFzalZpMFFYSHU4T2ppN04wOFg1bGZweUxha3p4MVh3eUE?oc=5",
       "source": "Yahoo Finance",
@@ -2041,8 +2447,8 @@
       "group_type": "B",
       "score": 4,
       "status": "公开报道·待独立核实",
-      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
-      "related": "圆方 · 信弘达 · 源采",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
       "is_core": 1
     },
     {
@@ -2287,7 +2693,7 @@
       "id": "a8e50c53cb72eff0d3",
       "category": "brand",
       "title": "Nikhil Kamath backs indē wild as Indian beauty brand looks to accelerate global expansion",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcWdobDJQN0ZVcHk2ZDM3MUYxUUJVMmlaZC10SDZfRHFlM3YwV2hIcDhtZmFuV3NISzMybUtDS3lFUThRM01OLWo0V290Uzh5SEoyZV9rUnZ1OHNkVGNCX1p0SndYcWpRRVROUE1hOE1haHI1bzFOT3ZaTzI0V2hnWGJrZkVHU3EzSmM4cFczOG4ycWQ4dzRpWFlyQTdoaS1ldzBWc3o3YjV2VlY2TTJBSkgwVi1YVE1fdDNucVNid3NHNU5NX3MwUkJSNTJCeE5XM1dIQ3BuTk9pN25tbnM3Z0VVcXFZUdIB5gFBVV95cUxNcWdobDJQN0ZVcHk2ZDM3MUYxUUJVMmlaZC10SDZfRHFlM3YwV2hIcDhtZmFuV3NISzMybUtDS3lFUThRM01OLWo0V290Uzh5SEoyZV9rUnZ1OHNkVGNCX1p0SndYcWpRRVROUE1hOE1haHI1bzFOT3ZaTzI0V2hnWGJrZkVHU3EzSmM4cFczOG4ycWQ4dzRpWFlyQTdoaS1ldzBWc3o3YjV2VlY2TTJBSkgwVi1YVE1fdDNucVNid3NHNU5NX3MwUkJSNTJCeE5XM1dIQ3BuTk9pN25tbnM3Z0VVcXFZUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVmZnQ2RjM09BeXNWUlAtcS1rLU1pWnZXbGkwZ1RXWDJtUExPMGRva3pYLXRNLV9rUW53YVdYVC1VQVMxS1c5ek5VdGFTaGJQU3pJa2swVHdkZUoxSm9tZ245MGtkNUt1SzdFQTFkWUYwbDdhY1AtNXl2UlNFU1dldFJ2UUF2NXBuWnhnXzRibUZoWEpHRHVYNm1xSXJiMHFySWFOaF9ock1MYkg1QUJyZ0xvcmxydXQtdDlhVTJlVENmaEJycTd1eHlWbTBVVXVBNzhtcGpfV3VZdkdXTlpJTdIB5gFBVV95cUxNcWdobDJQN0ZVcHk2ZDM3MUYxUUJVMmlaZC10SDZfRHFlM3YwV2hIcDhtZmFuV3NISzMybUtDS3lFUThRM01OLWo0V290Uzh5SEoyZV9rUnZ1OHNkVGNCX1p0SndYcWpRRVROUE1hOE1haHI1bzFOT3ZaTzI0V2hnWGJrZkVHU3EzSmM4cFczOG4ycWQ4dzRpWFlyQTdoaS1ldzBWc3o3YjV2VlY2TTJBSkgwVi1YVE1fdDNucVNid3NHNU5NX3MwUkJSNTJCeE5XM1dIQ3BuTk9pN25tbnM3Z0VVcXFZUQ?oc=5",
       "source": "Storyboard18",
       "published": "2026-11-25T12:46:02+00:00",
       "group_type": "B",
@@ -2466,8 +2872,22 @@
       "is_core": 0
     },
     {
+      "id": "c14c5cbf1a1dc99ac9",
+      "category": "brand",
+      "title": "The Vogue Business People Moves Tracker",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBSEtEUEEzbEtJZ1NYRGEwalJJYlJmb0tTZFRtZk9HN2tvTGZyZmxfZU5wODlHRnk0Q0lGcVlJUk1PdjRDdlpPOElWRTAwVjVoZElabWZmU3kxcGJ1WEhZYWo2RUZuMTZ4UkVPZHVoV2txZXUxczRQQg?oc=5",
+      "source": "Vogue",
+      "published": "2026-11-25T08:30:00+00:00",
+      "group_type": "B",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
+      "is_core": 0
+    },
+    {
       "id": "6642c3d3c23a43b83b",
-      "category": "market",
+      "category": "channels",
       "title": "Ulta Beauty (NasdaqGS:ULTA) Stock Forecast & Analyst Predictions",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UNHppTVpsRlVqX0tyYThMd3g5SGFiR2tsZmhJa0szLXdxRDNQU1VLdDBQOUJlT1UzYWViNl9MbkdxWURqTjZpT0ZOSF9CVTVHT1o2N1MzRlRod2F4LXVDakcyaDNNSWYwaE9FOFpNQTJmWjR0dnA2YQ?oc=5",
       "source": "Simply Wall St",
@@ -2475,8 +2895,8 @@
       "group_type": "B",
       "score": 3,
       "status": "公开报道·待独立核实",
-      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
-      "related": "圆方 · 信弘达 · 源采",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
       "is_core": 1
     },
     {
@@ -2551,7 +2971,7 @@
     },
     {
       "id": "d215c3165f46febfcc",
-      "category": "brand",
+      "category": "channels",
       "title": "South Korea's Xplus Beauty Unit Egg Cosmetics Wins Indonesia BPOM Sales Approval, Accelerates Push into 3 Southeast Asian Markets",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rVVN3QlFZRXZxdWozRTVueTdDWGRUejVhaHF1UzdPZHN0R2VXU1lPWGRpR2dFYndNbzN2b3BFZnVKaWJlQ09MMDdyR1lhY29CQjlMeEtrX1pHQ0U4ZW9rRjZBV3Y5OHJCVm1xWFYzcTdoTDd3RVE?oc=5",
       "source": "BigGo Finance",
@@ -2559,8 +2979,8 @@
       "group_type": "B",
       "score": 3,
       "status": "公开报道·待独立核实",
-      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
-      "related": "圆方 · 信弘达",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
       "is_core": 1
     },
     {
@@ -2576,6 +2996,20 @@
       "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
       "related": "跨行业观察",
       "is_core": 0
+    },
+    {
+      "id": "f138166906bf269e79",
+      "category": "channels",
+      "title": "Too Good To Go Expands Marketplace into Cosmetics and Personal Care",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnlIR0JCdk5wQ2I2dnAwcENFTjNpTF9xNC01Qzk2WHFfbmpuU1FjbW5QQjlkc3FCN2JPc1NmMFp3U19reFBaaWhWSzZ4TnFybjcxOG50bkVwWHJVYTgxTEhqTi1OZ1JUcEJFMm9pMHFhcGJ3OXdwVkpjanJQNXZSZkVZbTI3OWFneW1JRnVoSnJMNFJkTGtoMHp5dFNNMmpXVTQzRHBkMA?oc=5",
+      "source": "Global Cosmetics News",
+      "published": "2026-11-25T06:38:29+00:00",
+      "group_type": "B",
+      "score": 4,
+      "status": "公开报道·待独立核实",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
+      "is_core": 1
     },
     {
       "id": "6228ab00e18955d63f",
@@ -2604,6 +3038,20 @@
       "guidance": "核对INCI/原料合规、配方稳定性、功效证据与量产成本。",
       "related": "圆方 · Q-LAB",
       "is_core": 1
+    },
+    {
+      "id": "02cb5c290084de4a21",
+      "category": "brand",
+      "title": "Indē Wild Adds New Investor",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONnRzbUk0U3RwUmpkTFRGdW5GUXVoQU5YMG9pNnpyZzc1bDVpdnpCbGZuQW1HWkJPY3BhRTU1OUI5eGJ3eWtqNGNVc25Ed05GdGdGUkFicE5HdWJEbGNjcWc4Z25xdkJoczZVSjEwOHN5WTNRVHNYWkpsZEJNWUM0eFdhWHczaThjMTB0TTJfY1M?oc=5",
+      "source": "The Business of Fashion",
+      "published": "2026-11-25T06:00:00+00:00",
+      "group_type": "B",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
+      "is_core": 0
     },
     {
       "id": "2460e43c3f7dcb3013",
@@ -3153,16 +3601,16 @@
     },
     {
       "id": "fe515affa06cdafafe",
-      "category": "market",
+      "category": "packaging",
       "title": "Glass Packaging For Cosmetic Market Size Report, 2035",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeTNxYm4zYWhrUGFBX2l0TVRkX19zNWJpQy1tRmY3SXN6YkpPYTdOb3J5aHdCdFZqdmZPTnBjUHFzWl91eGd5YkJaUmo4OVFaOWg3Q2tjMm9aYkVlWjNabUxJYlJKQWIzWEx0cGRzdFF6TFpyVU1fYVNYRGJIV0N4WFBTYnFTOENjRjd6dU9ZWG90b0pq?oc=5",
       "source": "Grand View Research",
       "published": "2026-11-24T11:10:38+00:00",
-      "group_type": "B",
+      "group_type": "A",
       "score": 3,
       "status": "公开报道·待独立核实",
-      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
-      "related": "圆方 · 信弘达 · 源采",
+      "guidance": "联系包材供应商核实材质、MOQ、兼容性、专利与单价。",
+      "related": "圆方 · 源采 · 半柴",
       "is_core": 1
     },
     {
@@ -3236,17 +3684,31 @@
       "is_core": 0
     },
     {
+      "id": "cc44195f86199fcacb",
+      "category": "brand",
+      "title": "The Vogue Business AI Tracker",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5",
+      "source": "Vogue",
+      "published": "2026-11-24T09:30:00+00:00",
+      "group_type": "B",
+      "score": 2,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
+      "is_core": 0
+    },
+    {
       "id": "e4d9272c7ea42386d8",
-      "category": "packaging",
+      "category": "orders",
       "title": "Top 10 Private Label Cosmetics Suppliers in China: Topfeel Beauty’s Sustainable Packaging Edge",
       "link": "https://www.indystar.com/press-release/story/155696/top-10-private-label-cosmetics-suppliers-in-china-topfeel-beautys-sustainable-packaging-edge/",
       "source": "Google News 收录媒体",
       "published": "2026-11-24T09:20:00+00:00",
-      "group_type": "A",
+      "group_type": "B",
       "score": 3,
-      "status": "公开报道·待独立核实",
-      "guidance": "联系包材供应商核实材质、MOQ、兼容性、专利与单价。",
-      "related": "圆方 · 源采 · 半柴",
+      "status": "采购线索·待官方核实",
+      "guidance": "务必寻找正式采购公告、截止时间、资质要求和联系人；媒体报道不等于真实采购需求。",
+      "related": "圆方 · 信弘达",
       "is_core": 1
     },
     {
@@ -3289,6 +3751,20 @@
       "status": "公开报道·待独立核实",
       "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
       "related": "圆方 · 信弘达 · 源采",
+      "is_core": 1
+    },
+    {
+      "id": "8bed7a76ed3e7bf5e9",
+      "category": "brand",
+      "title": "e.l.f. Beauty (NYSE:ELF) previsión de las acciones y estimaciones de analistas",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LN2FpNW50bVhXVTBiVUJtcGlMT3d0NkwwLWhIV1dVOFgtRWpDckp3U2Y2TXZha19sN0k2V2VwMGVzNVBmSkt2XzVORlVoSzRnMW1HQTJuMXg0Zmh0VWdIVDJUZFJqQUtEblBaek1xSVVDWVJESjhCcmNlOA?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-11-24T08:00:00+00:00",
+      "group_type": "B",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
+      "related": "圆方 · 信弘达",
       "is_core": 1
     },
     {
@@ -3715,8 +4191,8 @@
       "id": "59eb39f616e69bb0aa",
       "category": "brand",
       "title": "Mielle Launches First- Ever Body Care Collection Formulated for Melanin-Rich Skin",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeURkVWFNVmN1dF9OYjNWQ0dPeWExSVVxVzRLUXZlakVLaWpqOGlhQWNjODB2VTJLZW1GX1ZVSjlIVEl2VVdadGI2SnYtb0dVQWNSYkJ2alhTUmtyNk94Q3RYUWM2dTJERFRfMTJCSWxqZlJTVGFodnoxUzFrcmh1TUN1Mmc1SklhWTR0SWpfM25YQl9sQWMxbU5ldFJiX0VLVW1Eb3dUNEZpY0FCd3dkWktsbGxpaE9CdHpTekxldGVrRjlQVS1CUEtheVgzNHJ4WFcwUXF2akQtWU1JMGVzQ0VSRHM3TEg2VXVHSkFvZV8tbWgzalE?oc=5",
-      "source": "Eastern Progress",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa1JQYk5Ua3lXRnhfMWZGMFlWNG5Hd2JmNXU5T2xFbmJHWmtBdDVibjcySm9Gc2l5NzgxOWd3Xy1EdXhSWHpoZDBlVHQxbEtPQjMzcjFXMTRFMVhXdFU4d1pZb2tMWU9Ydzk0NzJQWnFkajhJeURLTTM5TXEyY2JXMmx4R0s0VXNPbU54NzRVV3FmRVI5Z2lqZlVaQmhRSEdIeHZJUHBPNE9ncmkwYi02SkZnWXBac19BN25VaFVlYmNpNzU4TmcySElEODFYZlZBOEFV?oc=5",
+      "source": "PR Newswire",
       "published": "2026-11-23T17:53:00+00:00",
       "group_type": "B",
       "score": 4,
@@ -3839,7 +4315,7 @@
     },
     {
       "id": "c6eed336e39f915174",
-      "category": "brand",
+      "category": "channels",
       "title": "SuperOrdinary Expands Global Footprint Across Latin America and South Korea",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDdNWGN0eFR0RmplOGhJZjFtVzB6Q2Vvc3dqOGUwS3pCUWh0OEZQYXdha1duRFJCNlB0YlFuODhGTmxlUF9sbWVtblhaUDE1VHlmaXFJWXdfa3NHUXJXTGJKcGx3Z0xySEljbkJWX3VGYTBSV3hpSGo5Q0JkQnY5SWRBbW1sdldPMlZjOFY4azUyR0E1NDNpNERKQ242ZjhHN2x5NVkzNkZ1WFJpTVRr?oc=5",
       "source": "Yahoo Finance",
@@ -3847,8 +4323,8 @@
       "group_type": "B",
       "score": 3,
       "status": "公开报道·待独立核实",
-      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
-      "related": "圆方 · 信弘达",
+      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
+      "related": "信弘达 · 源采 · 半柴",
       "is_core": 0
     },
     {
@@ -3925,8 +4401,8 @@
       "id": "d5910cb8a1d1f36cd4",
       "category": "market",
       "title": "Vancouver Beauty-Tech Platform Turns Salon Memberships Into Monthly Revenue",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWERtclppbHUza2dtMEZiTFJqTnYyY181aUZTVGRYUTFQZ3JMOS0xcVFVUExrODJ3ZFppMmdKRVRPbkhnOERUdHVxWGhTM3JPMUJmVklISHRVSUxVWGl4VjVIa3VlN203TlE5czdlTjZUaHJSbENQd0ppUWdnaE5BZWRVaEIzOGY2eldpRDQ1djVENy0wVGRKUTZHbTZVeF9BQnBLelpVYTVJLWZTWnFPTmJLelFqRGZVZ2VaSmc5SGllVG9xRDBRWjJJbw?oc=5",
-      "source": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOTRhTm91SWJUdkhzaG5QREw4SlVaZE5ETjcyVDd2SUJPSm82Vllaa2VHU2dmd1FfUWVyajkzNU5UU0htN2xqT0tpNWlfRUY0aUJpandySUNUTnhQZWVadTZoQ3I4Qk4tckhnVEF3eHBHbGJrdUpoc1liUUsxeUljUDRTS3JvV1d3RVVjczVJZlFDQkRtdHJwMEhaOWc0ZllkRllIUHh0T2VwQkJ1a2VHd1ZJVG1yVGJBSTh6VFlfR2hFWnoydHRVbVJ2NktvVHhhTnc?oc=5",
+      "source": "TradingView",
       "published": "2026-11-23T13:59:00+00:00",
       "group_type": "B",
       "score": 3,
@@ -3995,8 +4471,8 @@
       "id": "8e88eb3128af13bc85",
       "category": "future",
       "title": "5 Biotech Stocks Investors Can Consider Adding to Their Portfolio",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORk5tZ3piLUJlLXBPWnBoRWxLUmh1dG1BOEtuUmVlOUFTYTZMXzd1dVZfY3lsMFlGYzNQLTlkemotalFIaTg2TUxHZ1pZWjFsb1NqNTcyMUtobFM4azEwdXhQdTJvajVMd1JiWkJVUXN6TjdXdGo0WjRUdDBaWlR2RmhiQkl1QW5LRm55OEZaLTJZWEp1Vnd6MWowWnRSMkRPOHdzWnpWTjZvc1NfWDNFdEE4SjlpZEVUSXlRV0hR?oc=5",
-      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWNGZkRQSl9LSWVubFczOHJqTlZJLUV5T3JpMjRYX1JNQ19tODJnbFdBdFpfeXpjLU9Qanlid0sydDVYRmNid2h0bDkzLW9GaXphOUxrbzVTNHoydFdLUE5oN25QUXRZa2xLYTlrR1ZqRmxOVkxiLUFBVV9OOVYyU3Q1OHdXSHBCblg3UFNrQnBHWU5iRHNxSW5aY2I?oc=5",
+      "source": "Yahoo Finance",
       "published": "2026-11-23T12:53:00+00:00",
       "group_type": "C",
       "score": 2,
@@ -4221,6 +4697,20 @@
       "title": "据报道，亚马逊以7.5亿美元收购Decart，估值约为5月份的1.9倍。",
       "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxOd20taUpWNUd3WlhuT3NPNDYtaUZ0eElEVjJFMUdDS3F2N0dOQXMteFZzTEdfZDh6dlBQVHdvUkdQX3VfUUFOVk84ZDRRVnFTYnRXTVVvOHZ3U2NIUzFZV1dseU5LRDRHX2Yxa2pkTXpSQ1RJSmhsN1BrNjc5Vmdsc1FfU2QwUHhYR0Y1TVBqR0hadm1tTU5RNTNJZGpKdWUyYm9tNHBQTGdRMGxCNU9QVkIxUk85ZHh6WEF6X25YSHJpYjVaOXVERXp2ajNWQURxZC13b2h6VmdpTVZSeTY0YmkzeW9IU3RpemJqUTZjb2lRUmhvZk9TYmNSRmg0Nzh0MXNTOXlPY1gyS0ZpQ3hsT3hrU1hTMWtfN3lTUGtUQUpDUTRhN2RvTzBpclB4NjFvR1RHeDRtcnRwdXg1VHVsMHBWTFk5X3dOVk1WalkzdzVwSVBQa2x3TFQtdVlCUEZWZlBJazdiZjk4cjdfQ0RQNlVxQkRfUTI1Y0RYMWg0QmI5bTB4NFBQSlBtSWQ0R3JkNWNxWWI0eEVEZ25KVXlsWXB3WEtFV3lWbnpWUHg1aVdyaDNOZUNoU3hyTmtLVTBLZnI3cjE2QlRmZ1ZITmc?oc=5",
       "source": "FourWeekMBA",
+      "published": "2026-11-23T08:00:00+00:00",
+      "group_type": "C",
+      "score": 3,
+      "status": "公开报道·待独立核实",
+      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
+      "related": "跨行业观察",
+      "is_core": 0
+    },
+    {
+      "id": "23bcfafd869a2e60f1",
+      "category": "future",
+      "title": "Governor Shapiro Secures Over $1 Billion Investment from Johnson & Johnson to Build New Cancer-Fighting Manufacturing Facility in Montgomery County, Creating More Than 500 New Jobs",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPRlh4Sk5PSjVsYjR0bFNNVngzd0xJRXAyUkpOZy05dW9GaFdLaDBnVTZPa2FCMGJTV3E2MGRDcWtWMjZxX2JLZDBaOC1oMU54OUwtRzlEbkJyQmtCWlRzNHhXdjFvOFpUekI4aVh6cWtUSDRfZDFWd3BaSHVGWEFmZ0ExY1N3T1pOZi16d0V3ZDRUdHFzTF9FVkYzQVV0RF9CTHFsWERES3VSY3hUYUFTa2Q1eW9FMVE5eHFZeE9fUjZVWW1laDdpNjQtWEhCWGRPZEljWHlCZ1A4bVdRMEItVlprZGk4YzYyN0ZsUGROY3lHTThLTm16dVF3WVZZQUZVcEVuR05uaV9SekEwZG1lYmlyZEx6NXQtZUVSbUhrYmRIMVdjeGI1Znc2RW9HLXM?oc=5",
+      "source": "PA Department of Community & Economic Development (.gov)",
       "published": "2026-11-23T08:00:00+00:00",
       "group_type": "C",
       "score": 3,
@@ -5476,20 +5966,6 @@
       "is_core": 0
     },
     {
-      "id": "1df97c7ac6caeb95b0",
-      "category": "market",
-      "title": "The Vogue Business Beauty Trend Tracker",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eFRtR1g5NG15VmJxdk9GX3B1V1FJdWRDdkJPb1pHMWk3d2pwMV81WFBURlJxaHRadVZTWUFKR1VSc21KX1lyVTUxa2NSa05nRmxUU1FRb1hFVWNvc2hDZ25YYUQ0Y09jMzNhLTZuWGk?oc=5",
-      "source": "Vogue",
-      "published": "2026-11-20T10:30:00+00:00",
-      "group_type": "B",
-      "score": 3,
-      "status": "公开报道·待独立核实",
-      "guidance": "识别需求趋势并与现有SKU、产品报价和目标客群交叉验证。",
-      "related": "圆方 · 信弘达 · 源采",
-      "is_core": 1
-    },
-    {
       "id": "8a063ade8c7e2ffd3d",
       "category": "brand",
       "title": "Saudi Arabia to introduce 15% minimum tax on multinational companies from January 2027",
@@ -6638,20 +7114,6 @@
       "is_core": 0
     },
     {
-      "id": "13c9f2a2057d17460b",
-      "category": "future",
-      "title": "Best Biotech Stocks to Buy for November 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GWXkyaXg4Q3V5d0p4LXVPSGgyNmJISEZjTDBzUXdOT3Y1b3ZxTFBmT3pXMU1rVldNd2REel9IaFBac2hZX1VibjczM0hFTmx1MUhOeXQyMkZXdy1vcW9sTzg3MmR6Q2F2QzVZYnhPcHY?oc=5",
-      "source": "Zacks Investment Research",
-      "published": "2026-11-19T08:00:00+00:00",
-      "group_type": "C",
-      "score": 2,
-      "status": "公开报道·待独立核实",
-      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
-      "related": "跨行业观察",
-      "is_core": 0
-    },
-    {
       "id": "3533eaddaaf64fecae",
       "category": "future",
       "title": "The Best AI Stocks to Buy Now",
@@ -7070,20 +7532,6 @@
       "guidance": "核对INCI/原料合规、配方稳定性、功效证据与量产成本。",
       "related": "圆方 · Q-LAB",
       "is_core": 1
-    },
-    {
-      "id": "c14c5cbf1a1dc99ac9",
-      "category": "channels",
-      "title": "The Vogue Business People Moves Tracker",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBSEtEUEEzbEtJZ1NYRGEwalJJYlJmb0tTZFRtZk9HN2tvTGZyZmxfZU5wODlHRnk0Q0lGcVlJUk1PdjRDdlpPOElWRTAwVjVoZElabWZmU3kxcGJ1WEhZYWo2RUZuMTZ4UkVPZHVoV2txZXUxczRQQg?oc=5",
-      "source": "Vogue",
-      "published": "2026-11-18T16:47:36+00:00",
-      "group_type": "B",
-      "score": 2,
-      "status": "公开报道·待独立核实",
-      "guidance": "判断渠道门槛、账期、毛利及能否小批量试点。",
-      "related": "信弘达 · 源采 · 半柴",
-      "is_core": 0
     },
     {
       "id": "c128a91f2a4762f519",
@@ -8153,7 +8601,7 @@
       "id": "f5040d8e7d1966683d",
       "category": "brand",
       "title": "Hansol Bio Expands Its Global Footprint with K-Beauty Manufacturing Expertise",
-      "link": "https://finance.yahoo.com/small-business/articles/hansol-bio-expands-global-footprint-012700850.html",
+      "link": "https://www.manilatimes.net/2026/11/18/tmt-newswire/pr-newswire/hansol-bio-expands-its-global-footprint-with-k-beauty-manufacturing-expertise/2472680",
       "source": "Google News 收录媒体",
       "published": "2026-11-17T16:00:00+00:00",
       "group_type": "B",
@@ -12378,20 +12826,6 @@
       "is_core": 0
     },
     {
-      "id": "cc44195f86199fcacb",
-      "category": "brand",
-      "title": "The Vogue Business AI Tracker",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5",
-      "source": "Vogue",
-      "published": "2026-11-10T11:00:00+00:00",
-      "group_type": "B",
-      "score": 2,
-      "status": "公开报道·待独立核实",
-      "guidance": "核实品牌背景、销量与供应链模式；如匹配，再研究业务拓展路径。",
-      "related": "圆方 · 信弘达",
-      "is_core": 0
-    },
-    {
       "id": "e6cd5c5e449401557a",
       "category": "future",
       "title": "AI Accelerates Agricultural Biotechnology as Crop Innovation Becomes More Predictive and Data-Driven",
@@ -14336,20 +14770,6 @@
       "guidance": "核对INCI/原料合规、配方稳定性、功效证据与量产成本。",
       "related": "圆方 · Q-LAB",
       "is_core": 1
-    },
-    {
-      "id": "23bcfafd869a2e60f1",
-      "category": "future",
-      "title": "Governor Shapiro Secures Over $1 Billion Investment from Johnson & Johnson to Build New Cancer-Fighting Manufacturing Facility in Montgomery County, Creating More Than 500 New Jobs",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPRlh4Sk5PSjVsYjR0bFNNVngzd0xJRXAyUkpOZy05dW9GaFdLaDBnVTZPa2FCMGJTV3E2MGRDcWtWMjZxX2JLZDBaOC1oMU54OUwtRzlEbkJyQmtCWlRzNHhXdjFvOFpUekI4aVh6cWtUSDRfZDFWd3BaSHVGWEFmZ0ExY1N3T1pOZi16d0V3ZDRUdHFzTF9FVkYzQVV0RF9CTHFsWERES3VSY3hUYUFTa2Q1eW9FMVE5eHFZeE9fUjZVWW1laDdpNjQtWEhCWGRPZEljWHlCZ1A4bVdRMEItVlprZGk4YzYyN0ZsUGROY3lHTThLTm16dVF3WVZZQUZVcEVuR05uaV9SekEwZG1lYmlyZEx6NXQtZUVSbUhrYmRIMVdjeGI1Znc2RW9HLXM?oc=5",
-      "source": "PA Department of Community & Economic Development (.gov)",
-      "published": "2026-11-06T08:00:00+00:00",
-      "group_type": "C",
-      "score": 3,
-      "status": "公开报道·待独立核实",
-      "guidance": "先研究实际付费需求、盈利模式和竞争壁垒，不形成投资建议。",
-      "related": "跨行业观察",
-      "is_core": 0
     },
     {
       "id": "53d130d3977fc5a3ed",
@@ -21507,11 +21927,11 @@
     }
   ],
   "status": {
-    "last_attempt": "2026-11-28T22:38:15+00:00",
-    "last_success": "2026-11-28T22:38:16+00:00",
+    "last_attempt": "2026-11-29T22:41:31+00:00",
+    "last_success": "2026-11-29T22:41:32+00:00",
     "fetched_sources": 21,
     "failed_sources": 9,
-    "new_items": 189,
+    "new_items": 165,
     "errors": [
       {
         "category": "market",
@@ -21526,9 +21946,9 @@
         "message": "syntax error: line 1, column 0"
       },
       {
-        "category": "brand",
+        "category": "orders",
         "provider": "bing",
-        "query": "美妆 护肤 品牌 新品 融资",
+        "query": "酒店用品 洗护 招标 采购",
         "message": "syntax error: line 1, column 0"
       },
       {
@@ -21538,15 +21958,9 @@
         "message": "syntax error: line 1, column 0"
       },
       {
-        "category": "packaging",
+        "category": "brand",
         "provider": "bing",
-        "query": "化妆品 包材 包装设计 泵头",
-        "message": "syntax error: line 1, column 0"
-      },
-      {
-        "category": "regulation",
-        "provider": "bing",
-        "query": "国家药监局 化妆品 新规 公告",
+        "query": "美妆 护肤 品牌 新品 融资",
         "message": "syntax error: line 1, column 0"
       },
       {
@@ -21556,15 +21970,21 @@
         "message": "syntax error: line 1, column 0"
       },
       {
-        "category": "orders",
+        "category": "regulation",
         "provider": "bing",
-        "query": "酒店用品 洗护 招标 采购",
+        "query": "国家药监局 化妆品 新规 公告",
         "message": "syntax error: line 1, column 0"
       },
       {
         "category": "research",
         "provider": "bing",
         "query": "化妆品 原料 配方 生物技术",
+        "message": "syntax error: line 1, column 0"
+      },
+      {
+        "category": "packaging",
+        "provider": "bing",
+        "query": "化妆品 包材 包装设计 泵头",
         "message": "syntax error: line 1, column 0"
       }
     ],
